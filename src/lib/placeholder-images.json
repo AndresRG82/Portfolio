@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-certificates",
+      "description": "Digital certificate system project image",
+      "imageUrl": "https://images.unsplash.com/photo-1754961968085-1f5799fd7a7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkaWdpdGFsJTIwY2VydGlmaWNhdGV8ZW58MHx8fHwxNzU5MjI5MjgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital certificate"
+    },
+    {
+      "id": "project-api-testing",
+      "description": "API testing framework project image",
+      "imageUrl": "https://images.unsplash.com/photo-1755287885611-3636e6725d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBpJTIwY29kZXxlbnwwfHx8fDE3NTkyNTMzODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "api code"
+    },
+    {
+      "id": "project-bdd-testing",
+      "description": "BDD web testing framework project image",
+      "imageUrl": "https://images.unsplash.com/photo-1593015584042-e5bce30842a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjB0ZXN0aW5nfGVufDB8fHx8MTc1OTI2MTU1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web testing"
+    }
+  ]
 }
